@@ -1,0 +1,5 @@
+.active-link {
+  color: #9810fa;
+  scale: 1.1;
+  transition: all 0.5s;
+}
